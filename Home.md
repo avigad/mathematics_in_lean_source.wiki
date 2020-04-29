@@ -44,6 +44,8 @@ Any objection to just doing the usual things? Set identities, order and equivale
 
 We can do something on finite sets and cardinalities (though this may mean fighting with the current mathlib).
 
+`union`, `Union`, `sUnion`, `bUnion`...
+
 ### Numbers
 
 What goes here? Proof by induction? Primes and gcd?
