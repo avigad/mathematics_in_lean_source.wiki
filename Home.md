@@ -5,17 +5,17 @@
 * We agree: lots of exercises.
 
 * We need Gabriel and Bryan to provide this functionality in VS Code:
-    - try it! button: creates a folder in a hierarchy with a snippet, or open if it is already there
-    - show more! button: opens a read-only file
+    - `try it!` button: creates a folder in a hierarchy with a snippet, or open if it is already there
+    - `show more!` button: opens a read-only file
   We need to come up with a general mechanism to specify where the files go.
 
-* The emphasis will be on mathematics rather than logic; we teach students the logic only insofar as they need to do mathematics. (But is still not clear to me whether it is bad to have some general schematic identities, or to say words like "conjunction" and "quantifier".)
+* The emphasis should be on mathematics rather than logic; we teach students the logic only insofar as they need to do mathematics. (But is still not clear to me whether it is bad to have some general schematic identities, or to say words like "conjunction" and "quantifier".)
 
 * Some sections should focus on basic skills: equational reasoning, proof by induction, etc. Others should be substantial mathematical examples, showing students how to use basic concepts in mathematics and how to write serious proofs.
 
-* The current site is [here](https://avigad.github.io/mathematics_in_lean/)
+* The current site is [here](https://avigad.github.io/mathematics_in_lean/).
 
-* Patrick's tutorial is [here](https://github.com/leanprover-community/tutorials/tree/exercises) 
+* Patrick's tutorial is [here](https://github.com/leanprover-community/tutorials/tree/exercises). 
 
 * Kevin's Lagrange gist is [here](https://gist.github.com/kbuzzard/31190cac767ccbdaeb417395b0f46b6f), Jeremy's follow up is [here](https://gist.github.com/avigad/2c26db447cda68e361b870060026c5f8).
 
@@ -56,9 +56,6 @@ I am not sure why Patrick is keen on this.
 
 ## Topology and analysis
 
-
-
-* 
     
 
 
