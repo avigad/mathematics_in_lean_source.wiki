@@ -29,46 +29,47 @@
 
 ### Basic skills
 
-Maybe follow Patrick's strategy?
 - equational reasoning
-- inequalities (basically using lemmas, forall, and implication)
+- universal quantifiers and implication
+- conjunction and negation
 - disjunctions
-- negations
 - existential quantifiers
 
-In Patrick's strategy, negations come after everything else. They are really tricky.
+(JA: I think I know how to do this now. I'll have a draft soon. I will use examples of proving ring identities and proving general facts from lattice axioms. These are a good way to introduce the basics, they are mathematically interesting, and the information will be useful later on. Also complete lattices: using lubs to define a glb is a good example of something that little more than pure logic.)
 
-### Sets, relations, and functions
+### Fundamentals
 
-Any objection to just doing the usual things? Set identities, order and equivalence relations, injective functions.
-
-We can do something on finite sets and cardinalities (though this may mean fighting with the current mathlib).
-
-`union`, `Union`, `sUnion`, `bUnion`...
+- sets (`union`, `Union`, `sUnion`, `bUnion`...)
+- relations (order relations and equivalence relations)
+- functions (injective / surjective, inverses, etc.)
+- finite sets and cardinality (a bit of combinatorics with finsets)
+- the finite (Cantor Bernstein)
 
 ### Numbers
 
-What goes here? Proof by induction? Primes and gcd?
-
-Patrick thinks the main thing here is fighting coercion hell. Test case: proving that 1/(n+1) tends to zero (with home brewed limit definition, no filters).
+- proof by induction
+- there exist infinitely many primes
+- integers, rationals, and reals
+- fighting coercion hell; test case: proving that 1/(n+1) tends to zero (with home brewed limit definition, no filters).
 
 ### Algebra
 
-* Elementary group theory?
-* rings
-* linear algebra
+- some elementary group theory
+- Lagrange?
+- Sensitivity conjecture?
+- linear algebra?
+- lattices and Galois connections
 
-### Lattices and Galois Connections
+This is crucial because it is a huge barrier to using mathlib. You cannot do subgroups, ideals, or any topology or analysis without lattices. Galois connections are less necessary to *use* those theories, but they are crucial for anyone who wants to get even a tiny bit of understanding of how things are set up.
 
-* definition of lattices
-* complete lattices
-* Galois connections
+### Topology
 
-Patrick thinks this is crucial because it is a huge barrier to using mathlib. You cannot do subgroups, ideals, or any topology or analysis without lattices. Galois connections are less necessary to *use* those theories, but they are crucial for anyone who wants to get even a tiny bit of understanding of how things are set up.
+- filters
+- topological spaces and metric spaces (with a pinch of uniform spaces). The forgetful inheritance pattern
+- big example: IVT
 
-### Topology and analysis
+### Calculus
 
-* filters
-* topological spaces and metric spaces (with a pinch of uniform spaces). The forgetful inheritance pattern
-* derivatives
-* integrals
+- derivatives
+- integrals
+- find some nice example that brings everything together
