@@ -1,6 +1,6 @@
 ## Notes
 
-* We need to come up with a start on a table of contents. It can change, but this will let us get started with the writing.
+* There is a start on a TOC below. It can change, but this will let us get started with the writing.
 
 * We agree: lots of exercises.
 
@@ -9,7 +9,9 @@
     - `show more!` button: opens a read-only file
   We need to come up with a general mechanism to specify where the files go.
 
-* The emphasis should be on mathematics rather than logic; we teach students the logic only insofar as they need to do mathematics. But is still not clear to Jeremy whether it is bad to have some general schematic identities, or to say words like "conjunction" and "quantifier". Patrick thinks we can use those words. In French math teaching we say quantifier everywhere, but don't have a word for conjunction. Here I don't see how to avoid needing words. Simply writing and and or doesn't blend with surrounding text, as illustrated by this sentence. And these words are not difficult to understand, the barrier is the lambda-calculus jargon.
+* We need a mechanism for generating stable tags for exercises.
+
+* The emphasis should be on mathematics rather than logic; we teach students the logic only insofar as they need to do mathematics. But we will use logical terminology and schematic presentation of logical rules when it is helpful.
 
 * Some sections should focus on basic skills: equational reasoning, proof by induction, etc. Others should be substantial mathematical examples, showing students how to use basic concepts in mathematics and how to write serious proofs.
 
@@ -21,7 +23,7 @@
 
 * Kevin's propositional exercises are [here](http://wwwf.imperial.ac.uk/~buzzard/xena/html/source/ch1_and_or_props/prop_exercises.html)
 
-* There are also exercises in TPIL and [Logic and Proof](http://leanprover.github.io/logic_and_proof/).
+* There are also exercises in [TPIL](https://leanprover.github.io/theorem_proving_in_lean/) and [Logic and Proof](http://leanprover.github.io/logic_and_proof/).
 
 * A glossary and a cheat sheet like [this one](https://www.imo.universite-paris-saclay.fr/~pmassot/enseignement/math114/tactiques.pdf) will be helpful.
 
