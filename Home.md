@@ -27,6 +27,8 @@
 
 * A glossary and a cheat sheet like [this one](https://www.imo.universite-paris-saclay.fr/~pmassot/enseignement/math114/tactiques.pdf) will be helpful.
 
+* Some sample uses of `norm_num` and `dec_trivial` are [here](https://gist.github.com/avigad/a9c750784b14273108a175c0765a57f8). 
+
 ## Ideas for a table of contents
 
 ### Basic skills
@@ -54,13 +56,20 @@
 - integers, rationals, and reals
 - fighting coercion hell; test case: proving that 1/(n+1) tends to zero (with home brewed limit definition, no filters).
 
+Other ideas: Fibonacci numbers, Catalan numbers, binomial coefficients, irrationality of sqrt 2, sums of four squares, congruences.
+
 ### Algebra
 
 - some elementary group theory
-- Lagrange?
+- some specific groups, like the dihedral group?
+- Lagrange (and Euler-Fermat as a corollary)?
+- Cauchy's theorem (if p divides o(G), then G has an element of order p)?
+- First isomorphism theorem?
 - Sensitivity conjecture?
 - linear algebra?
 - lattices and Galois connections
+
+Give background on declaring a structure and extending structures, using notation like `*` and `<`.
 
 This is crucial because it is a huge barrier to using mathlib. You cannot do subgroups, ideals, or any topology or analysis without lattices. Galois connections are less necessary to *use* those theories, but they are crucial for anyone who wants to get even a tiny bit of understanding of how things are set up.
 
