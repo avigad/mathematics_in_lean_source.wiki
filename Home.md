@@ -40,6 +40,7 @@
   - First isomorphism theorem?
   - Sensitivity conjecture?
   - linear algebra?
+  - Hilbert Basis Theorem?
   - lattices and Galois connections
 
 - Topology
