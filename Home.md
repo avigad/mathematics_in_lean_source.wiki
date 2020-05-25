@@ -16,49 +16,50 @@
 
 ## Ideas for a table of contents
 
-### Introduction: done
+- Introduction: done
 
-### Basics: done
+- Basics: done
 
-### Logic: done
+- Logic: done
 
-### Set Theory
+- Set Theory
 
-- sets, functions, relations, big unions, images, etc.
-- example: least upper bounds and greatest lower bounds in a complete lattice, and on the reals
-- inverses and choice
-- Cantor-Bernstein
+  - sets, functions, relations, big unions, images, etc.
+  - example: least upper bounds and greatest lower bounds in a complete lattice, and on the reals
+  - inverses and choice
+  - quotients, e.g. quotienting a pre-order to get an order
+  - Cantor-Bernstein
 
-### Algebra
+- Algebra
 
-- maybe the construction of the complex numbers?
-- some elementary group theory?
-- some specific groups, like the dihedral group?
-- Lagrange (and Euler-Fermat as a corollary)?
-- Cauchy's theorem (if p divides o(G), then G has an element of order p)?
-- First isomorphism theorem?
-- Sensitivity conjecture?
-- linear algebra?
-- lattices and Galois connections
+  - maybe the construction of the complex numbers?
+  - some elementary group theory?
+  - some specific groups, like the dihedral group?
+  - Lagrange (and Euler-Fermat as a corollary)?
+  - Cauchy's theorem (if p divides o(G), then G has an element of order p)?
+  - First isomorphism theorem?
+  - Sensitivity conjecture?
+  - linear algebra?
+  - lattices and Galois connections
 
-### Topology
+- Topology
 
-- filters
-- topological spaces and metric spaces (with a pinch of uniform spaces). The forgetful inheritance pattern
-- big example: IVT
+  - filters
+  - topological spaces and metric spaces (with a pinch of uniform spaces). The forgetful inheritance pattern
+  - big example: IVT
 
-### Calculus
+- Calculus
 
-- derivatives
-- integrals
-- find some nice example that brings everything together
+  - derivatives
+  - integrals
+  - find some nice example that brings everything together
 
-### Discrete Mathematics
+- Discrete Mathematics
 
-- finite sets and cardinality 
-- finite sums and products
-- maybe discrete probability, inclusion-exclusion?
-- Fibonacci numbers (can deal with casts to the complex numbers)
+  - finite sets and cardinality 
+  - finite sums and products
+  - maybe discrete probability, inclusion-exclusion?
+  - Fibonacci numbers (can deal with casts to the complex numbers)
 
 ## Skills to convey
 
