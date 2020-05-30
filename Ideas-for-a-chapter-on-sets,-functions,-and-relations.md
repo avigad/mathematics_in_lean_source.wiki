@@ -133,7 +133,6 @@ Theorem: a function is injective if and only if it has a left inverse, and surje
 Corollary: there is a surjection from `α` to `β` if and only if there as an injection from `β` to `α`.
 
 
-
 Relations
 ---------
 
@@ -158,7 +157,6 @@ Preorders. Example:
 
     example : reflexive (λ s t : set α, s ⊆* t) :=
     by { intro s, rw [subset_star, set.diff_self], apply finite_empty }
-
 
     example : transitive (λ s t : set α, s ⊆* t) :=
     sorry
