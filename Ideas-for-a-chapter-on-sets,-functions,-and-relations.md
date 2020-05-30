@@ -110,7 +110,7 @@ Example:
       contradiction
     end
 ```
-(Make the justifications of `h₂` and `h₃` sorry.)
+(Change the justifications of `h₂` and `h₃` to `sorry` and leave them as an exercise.)
 
 Define the set of upper bounds on a set of reals and lower bounds. Show that the greatest lower bound of the set of upper bounds is the least upper bound.
 
