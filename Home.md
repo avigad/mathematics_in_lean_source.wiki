@@ -30,6 +30,14 @@
   - quotients, e.g. quotienting a pre-order to get an order
   - Cantor-Bernstein
 
+- Types and structures
+
+  - defining new types, product types, subtypes (example: Gaussian integers)
+  - defining structures: simple examples from Floris' tutorial, make Gaussian integers a structure
+  - type classes
+  - numbers, cast, coercions (Rob's LFTCM session)
+  - more on the number systems, e.g. induction and recursion on nat?
+
 - Algebra
 
   - maybe the construction of the complex numbers?
