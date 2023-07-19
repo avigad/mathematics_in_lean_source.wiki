@@ -12,3 +12,5 @@ Here are notes and ideas for further chapters.
 
 * We should have a chapter on category theory.
 
+* We should discuss Aesop somewhere.
+
